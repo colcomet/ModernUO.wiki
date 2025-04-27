@@ -1,7 +1,4 @@
-# Rucci's UO Shard
-## Intro
-This is an introduction for players of the Rucci's UO Shard, just to give you a rough idea of what's going on!
-### Changes from Official UO
+## Changes from Official UO
 * Stat Cap 325
 * Skill Cap 1000
 * Individual stat cap 150
