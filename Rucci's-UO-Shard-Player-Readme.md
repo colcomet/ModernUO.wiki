@@ -6,6 +6,6 @@
 * `[loot` command automatically grabs nearby items on the ground or in corpses (but not other containers.) Sorts reagents and resources into the proper containers.
 * `[setbag` lets you target bags to put items for `[loot` and `[sort`. Options are: `loot`, `resource`, and `reagent`
 * `[equip #` lets you equip a specific set of items in your hands, such as weapons, shields, spellbooks, and the like. Unequips whatever you currently have in your hands, first.
-* `[setequip #` lets you specific a set of items to be equipped. Whatever you have equipped when you type the command will be set.
+* `[setequip #` lets you specific a set of items to be equipped. Whatever you have equipped when you type the command will be set. Options: **reagent**, **resource**, or **loot**.
 * `[unequip` removes whatever is in your hands and places it in your backpack. 
-* A few new creatures can be found around, which may be standalone additions or may be part of quests to gain special items. Options: **reagent**, **resource**, or **loot**.
+* A few new creatures can be found around, which may be standalone additions or may be part of quests to gain special items. 
