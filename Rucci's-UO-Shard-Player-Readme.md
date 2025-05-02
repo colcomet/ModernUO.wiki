@@ -8,4 +8,6 @@
 * `[equip #` lets you equip a specific set of items in your hands, such as weapons, shields, spellbooks, and the like. Unequips whatever you currently have in your hands, first.
 * `[setequip #` lets you specific a set of items to be equipped. Whatever you have equipped when you type the command will be set. 
 * `[unequip` removes whatever is in your hands and places it in your backpack. 
-* A few new creatures can be found around, which may be standalone additions or may be part of quests to gain special items. 
+* A few new creatures can be found around, which may be standalone additions or may be part of quests to gain special items.
+* Bag of holding items can be quested for.
+* Felucca has Trammel's movement rules; you can push through anything. Eventually the intent is to have it take some stamina each time you push through, except your own pets, until you no longer have enough stamina to push through anymore.
