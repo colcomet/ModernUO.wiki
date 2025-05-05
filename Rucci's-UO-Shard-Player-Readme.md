@@ -11,3 +11,4 @@
 * A few new creatures can be found around, which may be standalone additions or may be part of quests to gain special items.
 * Bag of holding items can be quested for.
 * Felucca has Trammel's movement rules; you can push through anything. Eventually the intent is to have it take some stamina each time you push through, except your own pets, until you no longer have enough stamina to push through anymore.
+* New characters are created in Felucca; Trammel is not supported.
