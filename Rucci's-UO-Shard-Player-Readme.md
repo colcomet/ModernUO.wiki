@@ -19,7 +19,7 @@
 * A few new creatures can be found around, which may be standalone additions or may be part of quests to gain special items.
 * Bag of Holding and Backpack of Reduction can be quested for.
 * A Soul Phylactery enables one free resurrection. It must be kept in the player's root backpack and be "filled" by taking it to any shrine and double-clicking it within range of the ankh there. It can be found as loot on certain monsters.
-* Increased decay time for corpses and bones
+* Increased decay time for player corpses and bones
 * Looting corpses should never flag one as criminal
 * Most locations can have Gate, Mark, and Recall cast to them.
 * Portable Forge item can be crafted.
