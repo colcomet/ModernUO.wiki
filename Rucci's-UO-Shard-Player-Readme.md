@@ -5,7 +5,7 @@
 * Max Hit Points equal to STR + 50
 * Enhanced skill gain for some skills which are particularly difficult to train, such as Taming, Stealing, and Lockpicking.
 * Reduced skill gain for some skills which gain extremely fast and passively, such as Meditation and Focus.
-* All maps/facets now implement *shove* in this way: As long as you have at least 10 stamina, you may shove through any mobile, which takes 10 stamina each time you do. Your own pets do not take stamina to push through. However, a minor modification must be made to the settings for this to work in Felucca. ((Link to come))
+* All maps/facets now implement *shove* in this way: As long as you have at least 10 stamina, you may shove through any mobile, which takes 10 stamina each time you do. Your own pets do not take stamina to push through. However, a minor modification must be made to the settings for this to work in Felucca. [Edit ClassicUO Profile to allow Felucca Shoving](https://github.com/colcomet/ModernUO/wiki/Editing-ClassicUO-Profile-to-allow-Felucca-Shoving)
 * New characters are created in Felucca
 * Trammel is not supported.
 * QOL Commands:
