@@ -17,6 +17,7 @@
     * `[setequip #` lets you specific a set of items to be equipped. Whatever you have equipped when you type the command will be set. 
     * `[unequip` removes whatever is in your hands and places it in your backpack. 
     * `[pets` lists the current pets you have, along with their locations and pet slots.
+    * `[where]` lists your current location, including region name.
 * A few new creatures can be found around, which may be standalone additions or may be part of quests to gain special items.
 * Bag of Holding and Backpack of Reduction can be quested for.
 * A Soul Phylactery enables one free resurrection. It must be kept in the player's root backpack and be "filled" by taking it to any shrine and double-clicking it within range of the ankh there. It can be found as loot on certain monsters.
