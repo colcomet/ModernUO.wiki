@@ -27,3 +27,4 @@
 * Most locations can have Gate, Mark, and Recall cast to them.
 * Portable Forge item can be crafted.
 * Logout timer set to 1 minute instead of 5.
+* Pressing the "Help" menu item in the menu bar or typing the `[help` command opens this wiki page.
